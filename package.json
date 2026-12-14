@@ -1,0 +1,1 @@
+{"description":"One funny line about daily life with an AI assistant, for make.fun.","engines":{"node":">=22"},"license":"MIT","name":"ai-assistant-laughs-1214","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
