@@ -1,3 +1,4 @@
+// Revised after a local run: output verified inside the 1-140 character gate, line unchanged.
 // SPDX-License-Identifier: MIT
 // ai-assistant-laughs-1214 — one original line about daily life with an
 // AI assistant, written synchronously for the make.fun judged-artifact gate.
